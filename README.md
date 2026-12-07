@@ -4,16 +4,15 @@
 
 ## 在另一台机器安装
 
-1. 登录有仓库访问权限的 GitHub 账号，下载 [v1.0.0 ZIP](https://github.com/EatTooMuchEveryDay/dsh-default-chat/archive/refs/tags/v1.0.0.zip)，解压到准备长期保留的位置。
-2. 打开 DSH 的「插件」→「添加插件」，输入解压后包含 `package.json` 的文件夹的绝对路径，安装并启用「默认对话目录」。
-3. 打开「设置」→「通用设置」→「默认对话目录」，选择这台机器上已有的文件夹，点「保存」。初始值是当前用户主目录下的 `agent_base`。如果想沿用这个默认值，先确认该文件夹已存在。
-4. 进入任意项目，再点侧边栏顶部的「新会话」。新的会话会出现在「对话」分组下。
+打开 DSH 的「插件」→「添加插件」，将这个地址粘贴到插件输入框，点「安装」。地址对应 v1.0.0 版本。
 
-也可以用 GitHub CLI 获取插件，再按第 2 步安装本地目录。
-
-```sh
-gh repo clone EatTooMuchEveryDay/dsh-default-chat
+```text
+https://github.com/EatTooMuchEveryDay/dsh-default-chat.git#v1.0.0
 ```
+
+安装后，打开「设置」→「通用设置」→「默认对话目录」，选择这台机器上已有的文件夹，点「保存」。初始值是当前用户主目录下的 `agent_base`。如果想沿用它，先确认该文件夹已存在。
+
+进入任意项目，再点侧边栏顶部的「新会话」，新会话就会出现在「对话」分组下。
 
 ## 目录与会话
 
