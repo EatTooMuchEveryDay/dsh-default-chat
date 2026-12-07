@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Default chat directory",
+    "description": "Choose a directory in Settings → General for new chats. Open them from the main New Session button and find them in the collapsible Chats group in the sidebar."
+  }
+}
